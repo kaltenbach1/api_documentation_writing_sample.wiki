@@ -36,5 +36,16 @@ End-point for this operation:
 Responses will return standard codes.
 Response Code `Code 200: OK`
 
+Response Code `401 Unauthorized`
+{
+    "error": {
+        "message": "Invalid API Key provided: <BearerT*ken>",
+        "type": "invalid_request_error"
+    }
+}
+
+#### Parameters
+<parameter 1> - this is when you should use it; type; optional/required; 
+
 - ... balance transactions
 - Charges
