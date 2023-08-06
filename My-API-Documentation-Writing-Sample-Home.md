@@ -33,5 +33,8 @@ End-point for this operation:
 
 **`{{baseUrl}}/v1/balance`**
 
+Responses will return standard codes.
+Response Code `Code 200: OK`
+
 - ... balance transactions
 - Charges
